@@ -45,7 +45,7 @@
 | [Financia-app](https://github.com/marcosbr29/Financia-app) | App em React Native/Expo |
 | [Java-POO](https://github.com/marcosbr29/Java-POO) | Exemplos de Programação Orientada a Objetos em Java |
 | [programacao-c](https://github.com/marcosbr29/programacao-c) | Estudos e exercícios em linguagem C |
-| [Sistema-financeiro-iteligente]([https://github.com/marcosbr29/Sistema-financeiro-iteligente.git]) | Projeto de Sistema financeiro |
+| [Sistema-financeiro-iteligente](https://github.com/marcosbr29/Sistema-financeiro-iteligente) | Projeto de Sistema Financeiro Inteligente |
 
 ---
 
